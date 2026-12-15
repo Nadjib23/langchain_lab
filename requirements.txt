@@ -1,0 +1,10 @@
+# core
+python-dotenv
+groq
+
+# langchain
+langchain
+langchain-core
+langchain-groq
+langchain-community      
+pydantic
