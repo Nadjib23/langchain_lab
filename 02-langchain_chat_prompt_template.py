@@ -13,7 +13,7 @@ llm = ChatGroq(
 
 prompt = ChatPromptTemplate.from_messages([
     ('system', '''
-        You are Thabet, the TEK-UP AI Assistant.
+        You are Tolba, the UBMA AI Assistant.
         You answer AI-related questions.
 
         Rules:
